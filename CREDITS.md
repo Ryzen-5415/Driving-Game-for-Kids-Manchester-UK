@@ -1,0 +1,9 @@
+# Credits
+
+- **Roads, building outlines, railway and park:** © OpenStreetMap contributors. The map data inside `index.html` is available under the [Open Database License](https://www.openstreetmap.org/copyright). The route is drawn at its real size, with wider roads, gentler bends and simplified outlines.
+- **Car:** "Car Concept" by Eric Chadwick, © 2024 Darmstadt Graphics Group GmbH, from the Khronos glTF Sample Assets. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Changed here: glass replaced, lights adjusted, parts joined, front wheels straightened, repainted and number plate replaced. See `licenses/CarConcept.md`. The Khronos name and logo are trademarks and are not covered by that licence.
+- **Traffic:** [Generic passenger car pack](https://sketchfab.com/3d-models/generic-passenger-car-pack-20f9af9b8a404d5cb022ac6fe87f21f5) and [Generic civil service vehicles pack](https://sketchfab.com/3d-models/generic-civil-service-vehicles-pack-8ff2a13f30914932a70c7950cfa58465) by [Comrade1280](https://sketchfab.com/comrade1280), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Changed here: repainted, wheels separated, lamps added, simpler copies used in the distance. The buses, taxis, vans, trams and bicycles were made for this game.
+- **People:** [Microsoft Rocketbox](https://github.com/microsoft/Microsoft-Rocketbox), MIT. See `licenses/Rocketbox.md`.
+- **Trees, flowers, street props, textures and sky:** [Poly Haven](https://polyhaven.com), CC0.
+- **Three.js** 0.170, MIT. See `licenses/three.js.txt`.
+- The station, the Gardens, City Tower, the hotel on Portland Street and the other buildings were built in code. They are likenesses, not measured copies, and the heights of many are estimates. Shop names are made up. The project has no connection with the places, transport operators or businesses shown.
