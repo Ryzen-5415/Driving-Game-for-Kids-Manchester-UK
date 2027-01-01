@@ -1,40 +1,73 @@
-# Manchester driving game
+# Buzz around Manchester
 
-A gentle 3D driving game for young children, set around Piccadilly in Manchester, UK. It runs in the browser.
+A gentle 3D driving game for small children, set in the whole real city of Manchester, UK. It runs in the browser, on a computer, a tablet or a phone, and it also works without the internet once you have downloaded it.
 
-![Driving past Piccadilly Gardens](pictures/2-piccadilly-gardens.jpg)
+![The start screen, with the car beside the big wheel](pictures/1-start.jpg)
 
-You drive a 2 km loop based on real streets: past Piccadilly station, along the Gardens, down Portland Street and back between the brick warehouses. There are yellow double-decker buses, black cabs, cyclists, people crossing, traffic lights and rain. Kid mode, on by default, helps with the steering and keeps the car from bumping into traffic.
+**Play it here:** https://ryzen-5415.github.io/Driving-Game-for-Kids-Manchester-UK/
 
-The streets and building outlines are real, but the loop is made for the game. It ignores one-way streets and bus-only sections, so don't use it to find your way.
+Hold one key and the car drives itself along the street, keeps its lane, waits at red lights and lets people cross. Press left or right to choose the next turn. There is no racing, no crashing and nothing to lose, so a four-year-old can play it with a grown-up beside them.
 
-## Play it
+## What is in it
+
+- About 340 square kilometres of real streets: 305,000 buildings, 609,000 trees, hills, canals with locks, railways, tram lines, bus stations and traffic lights.
+- 53 famous places rebuilt by hand, from the Town Hall, Piccadilly station with its long arched roofs and Oxford Road station with its wooden shells to Chinatown's arch, both football grounds, the museum on Oxford Road, Salford Quays and the airport.
+- Seven ways to get about: a car, a black cab, a yellow double-decker bus, a fire engine, a tram, flying as a bee, and riding on a friendly dinosaur.
+- Places to go into: a toy shop where you choose a toy that rides along, a fire station with a brass pole, and the museum, where the dinosaur sleeps until you tickle his nose.
+- A farm in Wythenshawe Park with cows, sheep, goats, pigs, donkeys, hens and ducks that come to the fence and eat out of your hand, and a red tractor you drive yourself: the farmer stands on the trailer and throws hay while the sheep and the cows run behind you.
+- A steam train you drive yourself, high above the streets on the old brick viaducts from Piccadilly to Victoria: you pull the lever and blow the whistle, the fireman shovels the coal.
+- Rides: the big wheel, a carousel with golden rings, a big yellow digger on a building site, and swings and slides in hundreds of playgrounds.
+- Things to do: find 100 hidden bees, put out fires with the water cannon on the fire engine's roof, pick up passengers, play football in a full stadium, fill up at the petrol pump, go through the car wash, chase a dragon dance, throw the dinosaur an ice cream, collect 40 stickers and take postcards.
+- Four seasons, rain with puddles, snow, thunderstorms, rainbows, and nights with floodlit buildings.
+- Bea the bee, who shows the way, tells you about the city and helps when somebody does not know what to do next.
+
+| | |
+| --- | --- |
+| ![Oldham Street in autumn](pictures/2-street.jpg) | ![Your own hands on the steering wheel](pictures/3-drivers-seat.jpg) |
+| ![The dinosaur goes for a walk](pictures/4-dinosaur.jpg) | ![The dinosaur asleep in the museum](pictures/5-museum.jpg) |
+| ![The carousel in Piccadilly Gardens](pictures/6-carousel.jpg) | ![Digging on a building site](pictures/7-digger.jpg) |
+| ![Football with 20,000 people](pictures/8-football.jpg) | ![The fire station on London Road with its doors open](pictures/9-fire-station.jpg) |
+| ![Winter in the Northern Quarter](pictures/10-winter.jpg) | ![The bus on a rainy evening](pictures/11-night-bus.jpg) |
+| ![Feeding the animals on the farm](pictures/12-farm.jpg) | ![The dogs you meet on your way, all in Piccadilly Gardens for once](pictures/13-dogs.jpg) |
+| ![The steam train on the viaduct over the river Irwell](pictures/16-steam-train.jpg) | ![Piccadilly station under its arched roofs](pictures/17-station.jpg) |
+| ![Driving the red tractor](pictures/14-tractor.jpg) | ![Flying like a bee over the lake in Heaton Park](pictures/15-flying.jpg) |
+
+## Play it without the internet
 
 1. Choose **Code**, then **Download ZIP**, and unpack it.
-2. Open `index.html` in a recent browser on a computer with a keyboard. Nothing needs installing.
+2. Open `index.html` in a recent browser. Nothing needs installing.
 
-The game files are about 127 MB, so loading can take a while.
+The files take about 155 MB. A computer with its own graphics chip is best; the game lowers its own sharpness on slower ones.
+
+## Keys
 
 | Key | What it does |
 | --- | --- |
-| 1 | Start or stop the engine |
-| Arrow keys | Drive |
-| 2, 3 | Left and right indicators. Left also turns into the next side street |
-| 4 | Horn: traffic moves aside |
-| 5, 6, 7, 8 | Lights, wipers, rain, music |
-| C | Look from inside or outside |
-| R | Back onto the road |
-| V | Change the paint |
-| M | Sound on or off |
+| ↑ and ↓ | Drive and brake |
+| ← and → | Choose the next turn |
+| Enter | Say yes to an offer, such as "Ride the carousel" |
+| Space or 1 | Horn. People wave, dogs bark, the dragon bows. The dinosaur roars |
+| 4 | Lights |
+| 5 | Wipers. The dinosaur shakes himself dry |
+| 6 | Look from behind, from the driver's seat, from above, from the front, from the side |
+| 7, 8 | Radio, time of day |
+| 9 | Bea shows you the way to something nice |
+| M | City map: fly over the city and choose where to land |
+| P | Take a photo |
+| Esc | Menu with vehicles, seasons, weather, stickers, help, sound and picture settings |
 
-![Looking out from the driver's seat](pictures/4-drivers-seat.jpg)
+On a tablet or phone the same things are big buttons. If you add the page to the home screen, the game opens in full screen like an app. A game controller works too: push the left stick forward (or pull the right trigger) to drive, left and right to steer, and press Y to say yes to an offer.
 
-![Between the brick warehouses](pictures/5-brick-warehouses.jpg)
+## Good to know
+
+This is a game, not a map to find your way with. The streets, building outlines and heights are real. Shop names, people and vehicles are made up, and the famous buildings are likenesses. The project has no connection with the places, transport operators or businesses shown.
+
+Settings and stickers stay on your own device. The game sends nothing anywhere.
 
 ## How it was made
 
-Claude Code wrote the code from plain-language requests, followed by rounds of testing and corrections. The game uses [Three.js](https://threejs.org). `index.html` holds the game, and `data/` holds the packed models, textures and library.
+Claude Code wrote the code from plain-language requests, followed by many rounds of testing and corrections. The game uses [three.js](https://threejs.org). `index.html` and `game.js` hold the game, and `data/` holds the packed city, textures, models and sounds.
 
 ## Credits
 
-See [CREDITS.md](CREDITS.md). The models, people and map data belong to their makers and keep their own licences.
+See [CREDITS.md](CREDITS.md). The map data, models, people and sounds belong to their makers and keep their own licences.
