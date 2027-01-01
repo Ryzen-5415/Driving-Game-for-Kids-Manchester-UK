@@ -30,7 +30,7 @@ Hold one key and the car drives itself along the street, keeps its lane, waits a
 | ![Winter in the Northern Quarter](pictures/10-winter.jpg) | ![The bus on a rainy evening](pictures/11-night-bus.jpg) |
 | ![Feeding the animals on the farm](pictures/12-farm.jpg) | ![The dogs you meet on your way, all in Piccadilly Gardens for once](pictures/13-dogs.jpg) |
 | ![The steam train on the viaduct over the river Irwell](pictures/16-steam-train.jpg) | ![Piccadilly station under its arched roofs](pictures/17-station.jpg) |
-| ![Driving the red tractor](pictures/14-tractor.jpg) | ![Flying like a bee over the lake in Heaton Park](pictures/15-flying.jpg) |
+| ![Driving the red tractor](pictures/14-tractor.jpg) | ![Flying with Bea over the Northern Quarter](pictures/15-flying.jpg) |
 
 ## Play it without the internet
 
