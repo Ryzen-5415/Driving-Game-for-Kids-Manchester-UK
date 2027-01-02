@@ -15,7 +15,8 @@ Hold one key and the car drives itself along the street, keeps its lane, waits a
 - Seven ways to get about: a car, a black cab, a yellow double-decker bus, a fire engine, a tram, flying as a bee, and riding on a friendly dinosaur.
 - Places to go into: a toy shop where you choose a toy that rides along, a fire station with a brass pole, and the museum, where the dinosaur sleeps until you tickle his nose.
 - A farm in Wythenshawe Park with cows, sheep, goats, pigs, donkeys, hens and ducks that come to the fence and eat out of your hand, and a red tractor you drive yourself: the farmer stands on the trailer and throws hay while the sheep and the cows run behind you.
-- A steam train you drive yourself, high above the streets on the old brick viaducts from Piccadilly to Victoria: you pull the lever and blow the whistle, the fireman shovels the coal.
+- A steam train you drive yourself, high above the streets on the old brick viaducts from Piccadilly to Victoria and over the river on the big steel arch bridge: you pull the lever and blow the whistle, the fireman shovels the coal, and families wave from the square beside the bridge.
+- A duck family that wants to cross the road. All the cars wait, Bea counts the ducklings as they hop down the kerb, and the last one needs a little longer.
 - Rides: the big wheel, a carousel with golden rings, a big yellow digger on a building site, and swings and slides in hundreds of playgrounds.
 - Things to do: find 100 hidden bees, put out fires with the water cannon on the fire engine's roof, pick up passengers, play football in a full stadium, fill up at the petrol pump, go through the car wash, chase a dragon dance, throw the dinosaur an ice cream, collect 40 stickers and take postcards.
 - Four seasons, rain with puddles, snow, thunderstorms, rainbows, and nights with floodlit buildings.
@@ -29,7 +30,8 @@ Hold one key and the car drives itself along the street, keeps its lane, waits a
 | ![Football with 20,000 people](pictures/8-football.jpg) | ![The fire station on London Road with its doors open](pictures/9-fire-station.jpg) |
 | ![Winter in the Northern Quarter](pictures/10-winter.jpg) | ![The bus on a rainy evening](pictures/11-night-bus.jpg) |
 | ![Feeding the animals on the farm](pictures/12-farm.jpg) | ![The dogs you meet on your way, all in Piccadilly Gardens for once](pictures/13-dogs.jpg) |
-| ![The steam train on the viaduct over the river Irwell](pictures/16-steam-train.jpg) | ![Piccadilly station under its arched roofs](pictures/17-station.jpg) |
+| ![The steam train comes to the steel arch bridge over the river Irwell](pictures/16-steam-train.jpg) | ![Piccadilly station under its arched roofs](pictures/17-station.jpg) |
+| ![A duck family crosses the road](pictures/18-ducks.jpg) | ![Waving at the train from Wheel Square](pictures/19-wheel-square.jpg) |
 | ![Driving the red tractor](pictures/14-tractor.jpg) | ![Flying with Bea over the Northern Quarter](pictures/15-flying.jpg) |
 
 ## Play it without the internet
