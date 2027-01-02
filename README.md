@@ -11,15 +11,16 @@ Hold one key and the car drives itself along the street, keeps its lane, waits a
 ## What is in it
 
 - About 340 square kilometres of real streets: 305,000 buildings, 609,000 trees, hills, canals with locks, railways, tram lines, bus stations and traffic lights.
-- 54 famous places rebuilt by hand, from the Town Hall, Piccadilly station with its long arched roofs, Oxford Road station with its wooden shells and the old Mayfield station with a market and a tiny steam train on its roof to Chinatown's arch, both football grounds, the museum on Oxford Road, Salford Quays and the airport.
+- 55 famous places rebuilt by hand, from the Town Hall, Piccadilly station with its long arched roofs, Oxford Road station with its wooden shells and the old Mayfield station with a market and a tiny steam train on its roof to Chinatown's arch, both football grounds, the museum on Oxford Road, Salford Quays and the airport.
 - Seven ways to get about: a car, a black cab, a yellow double-decker bus, a fire engine, a tram, flying as a bee, and riding on a friendly dinosaur.
 - Places to go into: a toy shop where you choose a toy that rides along, a fire station with a brass pole, and the museum, where the dinosaur sleeps until you tickle his nose.
 - A farm in Wythenshawe Park with cows, sheep, goats, pigs, donkeys, hens and ducks that come to the fence and eat out of your hand, and a red tractor you drive yourself: the farmer stands on the trailer and throws hay while the sheep and the cows run behind you.
 - A steam train you drive yourself, high above the streets on the old brick viaducts from Piccadilly to Victoria and over the river on the big steel arch bridge: you pull the lever and blow the whistle, the fireman shovels the coal, and families wave from the square beside the bridge.
 - A ride in a hot-air balloon with Bea's face. You hold a key to make the flame, fly over the whole city while the sky turns from gold to pink and the lamps come on, greet six other balloons, send little bears down on parachutes, and land in a park where the balloons light up one by one to "Twinkle, Twinkle, Little Star".
+- A canal boat ride on the real Rochdale Canal, from Canal Street to Castlefield, 1.5 kilometres long. You hold the tiller of a painted narrowboat, work six locks with the space bar while the lock keepers push the heavy oak gates, pass swans, a heron and a kingfisher, glide through a tunnel full of rainbow lights, and arrive in the evening, where every key press plays a note of a song and lights more lanterns on the water.
 - A duck family that wants to cross the road. All the cars wait, Bea counts the ducklings as they hop down the kerb, and the last one needs a little longer.
 - Rides: the big wheel, a carousel with golden rings, a big yellow digger on a building site, and swings and slides in hundreds of playgrounds.
-- Things to do: find 100 hidden bees, put out fires with the water cannon on the fire engine's roof, pick up passengers, play football in a full stadium, fill up at the petrol pump, go through the car wash, chase a dragon dance, throw the dinosaur an ice cream, collect 41 stickers and take postcards.
+- Things to do: find 100 hidden bees, put out fires with the water cannon on the fire engine's roof, pick up passengers, play football in a full stadium, fill up at the petrol pump, go through the car wash, chase a dragon dance, throw the dinosaur an ice cream, collect 42 stickers and take postcards.
 - Four seasons, rain with puddles, snow, thunderstorms, rainbows, and nights with floodlit buildings.
 - Bea the bee, who shows the way, tells you about the city and helps when somebody does not know what to do next.
 
@@ -35,13 +36,14 @@ Hold one key and the car drives itself along the street, keeps its lane, waits a
 | ![A duck family crosses the road](pictures/18-ducks.jpg) | ![Waving at the train from Wheel Square](pictures/19-wheel-square.jpg) |
 | ![Driving the red tractor](pictures/14-tractor.jpg) | ![Flying with Bea over the Northern Quarter](pictures/15-flying.jpg) |
 | ![Bea's balloon over the old Mayfield station](pictures/20-balloon.jpg) | ![The tiny train, the helter-skelter and the market on top of Mayfield station](pictures/21-mayfield.jpg) |
+| ![Steering the painted narrowboat down the Rochdale Canal](pictures/22-canal-boat.jpg) | ![Lanterns on the water at Castlefield](pictures/23-castlefield.jpg) |
 
 ## Play it without the internet
 
 1. Choose **Code**, then **Download ZIP**, and unpack it.
 2. Open `index.html` in a recent browser. Nothing needs installing.
 
-The files take about 160 MB. A computer with its own graphics chip is best; the game lowers its own sharpness on slower ones.
+The files take about 170 MB. A computer with its own graphics chip is best; the game lowers its own sharpness on slower ones. Phones and tablets get a lighter version by themselves, which loads less and needs far less memory.
 
 ## Keys
 
